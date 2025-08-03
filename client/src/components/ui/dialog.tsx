@@ -3,6 +3,7 @@
 import * as React from "react"
 import * as DialogPrimitive from "@radix-ui/react-dialog"
 import { X } from "lucide-react"
+import { VisuallyHidden } from "@/components/ui/visually-hidden"
 
 import { cn } from "@/lib/utils"
 
